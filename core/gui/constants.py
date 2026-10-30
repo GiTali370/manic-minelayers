@@ -1,0 +1,39 @@
+"""Constantes graphiques, palette de couleurs et typographie pour l'interface Tkinter."""
+
+BG_WINDOW = "#ECEFF1"
+BG_CARD = "#FFFFFF"
+BG_HEADER = "#37474F"
+
+COLOR_CELL_LIGHT = "#FFFFFF"
+COLOR_CELL_DARK = "#F0F3F4"
+COLOR_GRID_BORDER = "#CFD8DC"
+
+COLOR_MARK_BG = "#455A64"
+COLOR_MARK_INNER = "#37474F"
+COLOR_MARK_TEXT = "#B0BEC5"
+
+COLOR_P1 = "#1E88E5"
+COLOR_P1_DARK = "#0D47A1"
+COLOR_P2 = "#E53935"
+COLOR_P2_DARK = "#B71C1C"
+
+COLOR_LEGAL_DOT = "#4CAF50"
+COLOR_LEGAL_BORDER = "#2E7D32"
+
+COLOR_DRAW = "#607D8B"
+
+COLOR_PRIMARY = "#1976D2"
+COLOR_SUCCESS = "#388E3C"
+COLOR_DANGER = "#D32F2F"
+
+DEFAULT_CELL_SIZE = 72
+DEFAULT_ROWS = 5
+DEFAULT_COLUMNS = 10
+
+FONT_TITLE = ("Helvetica", 20, "bold")
+FONT_SUBTITLE = ("Helvetica", 11)
+FONT_SECTION = ("Helvetica", 13, "bold")
+FONT_HEADER = ("Helvetica", 13, "bold")
+FONT_BODY = ("Helvetica", 11)
+FONT_BUTTON = ("Helvetica", 11, "bold")
+FONT_STATUS = ("Helvetica", 10)
